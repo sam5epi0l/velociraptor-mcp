@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Velociraptor specific
+api_client.yaml
+server.config.yaml
+local.server.config.yaml
+v_data/
+*.log
+*.filter
+*.ef
